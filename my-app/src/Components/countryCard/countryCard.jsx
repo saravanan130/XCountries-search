@@ -1,6 +1,6 @@
 export default function CountryCard({ name, flag }) {
   return (
-    <div
+    <div className = "countryCard"
       style={{
         display: "flex",
         flexDirection: "column",
